@@ -2,3 +2,4 @@ gggbg
 nuu
 nuun
 to run the server execute manage.py file
+configurations get updated with python latest changes and depencdenciesit
